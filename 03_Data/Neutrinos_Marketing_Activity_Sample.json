@@ -1,0 +1,111 @@
+[
+  {
+    "account_id": "northwestern-mutual",
+    "as_of": "2026-12-07",
+    "period": "Last 90 days",
+    "hs_contacts": 180,
+    "hs_engaged_contacts": 9,
+    "hs_email_sends": 1420,
+    "hs_email_opens": 386,
+    "hs_email_clicks": 41,
+    "hs_form_submissions": 3,
+    "hs_page_views": 212,
+    "hs_visits": 96,
+    "hs_last_visit": "2026-12-04",
+    "hs_open_deals": 1,
+    "hs_deals_created": 1,
+    "ga_sessions": 316,
+    "ga_users": 142,
+    "ga_engaged_sessions": 188,
+    "ga_engagement_rate": 0.61,
+    "ga_avg_time_sec": 96,
+    "ga_conversions": 4,
+    "trend": [
+      {"week": "2026-09-14", "sessions": 17}, {"week": "2026-09-21", "sessions": 19}, {"week": "2026-09-28", "sessions": 15},
+      {"week": "2026-10-05", "sessions": 24}, {"week": "2026-10-12", "sessions": 23}, {"week": "2026-10-19", "sessions": 19},
+      {"week": "2026-10-26", "sessions": 24}, {"week": "2026-11-02", "sessions": 23}, {"week": "2026-11-09", "sessions": 30},
+      {"week": "2026-11-16", "sessions": 28}, {"week": "2026-11-23", "sessions": 35}, {"week": "2026-11-30", "sessions": 28},
+      {"week": "2026-12-07", "sessions": 31}
+    ],
+    "sources": [
+      {"channel": "Organic Search", "sessions": 124},
+      {"channel": "Paid Social (LinkedIn)", "sessions": 74},
+      {"channel": "Email", "sessions": 52},
+      {"channel": "Direct", "sessions": 44},
+      {"channel": "Referral", "sessions": 22}
+    ],
+    "pages": [
+      {"page": "/resource-hub/ai-powered-underwriting/", "views": 46},
+      {"page": "/solutions/life-and-annuity/", "views": 38},
+      {"page": "/platform/", "views": 31},
+      {"page": "/resource-hub/underwriting-readiness-in-the-age-of-ai/", "views": 24},
+      {"page": "/get-a-demo/", "views": 12},
+      {"page": "/case-studies/", "views": 9}
+    ],
+    "contacts": [
+      {"contact": "VP, Underwriting Technology", "engagement_score": 74, "emails_opened": 14, "emails_clicked": 4, "forms": 1, "last_interaction": "2026-12-04", "last_type": "Website visit"},
+      {"contact": "Director, Underwriting Automation", "engagement_score": 58, "emails_opened": 11, "emails_clicked": 3, "forms": 1, "last_interaction": "2026-12-02", "last_type": "Form submitted"},
+      {"contact": "Director, Enterprise Architecture", "engagement_score": 41, "emails_opened": 9, "emails_clicked": 2, "forms": 0, "last_interaction": "2026-11-27", "last_type": "Email clicked"},
+      {"contact": "Chief Data Officer", "engagement_score": 33, "emails_opened": 8, "emails_clicked": 1, "forms": 0, "last_interaction": "2026-11-20", "last_type": "Email opened"},
+      {"contact": "Head of New Business", "engagement_score": 27, "emails_opened": 6, "emails_clicked": 1, "forms": 1, "last_interaction": "2026-11-14", "last_type": "Form submitted"},
+      {"contact": "Underwriting Operations Manager", "engagement_score": 19, "emails_opened": 5, "emails_clicked": 0, "forms": 0, "last_interaction": "2026-11-03", "last_type": "Email opened"}
+    ],
+    "forms": [
+      {"date": "2026-12-02", "form": "AI-Powered Underwriting: asset download", "contact": "Director, Underwriting Automation"},
+      {"date": "2026-11-14", "form": "Underwriting readiness whitepaper", "contact": "Head of New Business"},
+      {"date": "2026-10-21", "form": "Webinar registration: Agentic AI in L&A", "contact": "VP, Underwriting Technology"}
+    ]
+  },
+  {
+    "account_id": "massmutual",
+    "as_of": "2026-12-07",
+    "period": "Last 90 days",
+    "hs_contacts": 96,
+    "hs_engaged_contacts": 4,
+    "hs_email_sends": 760,
+    "hs_email_opens": 171,
+    "hs_email_clicks": 14,
+    "hs_form_submissions": 1,
+    "hs_page_views": 88,
+    "hs_visits": 41,
+    "hs_last_visit": "2026-11-30",
+    "hs_open_deals": 0,
+    "hs_deals_created": 0,
+    "ga_sessions": 134,
+    "ga_users": 71,
+    "ga_engaged_sessions": 69,
+    "ga_engagement_rate": 0.51,
+    "ga_avg_time_sec": 71,
+    "ga_conversions": 1,
+    "trend": [
+      {"week": "2026-09-14", "sessions": 4}, {"week": "2026-09-21", "sessions": 11}, {"week": "2026-09-28", "sessions": 8},
+      {"week": "2026-10-05", "sessions": 14}, {"week": "2026-10-12", "sessions": 10}, {"week": "2026-10-19", "sessions": 9},
+      {"week": "2026-10-26", "sessions": 9}, {"week": "2026-11-02", "sessions": 12}, {"week": "2026-11-09", "sessions": 11},
+      {"week": "2026-11-16", "sessions": 12}, {"week": "2026-11-23", "sessions": 11}, {"week": "2026-11-30", "sessions": 12},
+      {"week": "2026-12-07", "sessions": 11}
+    ],
+    "sources": [
+      {"channel": "Paid Social (LinkedIn)", "sessions": 46},
+      {"channel": "Organic Search", "sessions": 39},
+      {"channel": "Email", "sessions": 24},
+      {"channel": "Direct", "sessions": 17},
+      {"channel": "Referral", "sessions": 8}
+    ],
+    "pages": [
+      {"page": "/resource-hub/agentic-ai-a-practical-guide-for-insurance-organizations/", "views": 21},
+      {"page": "/platform/ai-orchestration/", "views": 17},
+      {"page": "/solutions/life-and-annuity/", "views": 14},
+      {"page": "/platform/", "views": 11},
+      {"page": "/about/", "views": 6}
+    ],
+    "contacts": [
+      {"contact": "Head of AI Strategy and Partnerships", "engagement_score": 49, "emails_opened": 10, "emails_clicked": 3, "forms": 1, "last_interaction": "2026-11-30", "last_type": "Website visit"},
+      {"contact": "Head of AI Platforms", "engagement_score": 31, "emails_opened": 7, "emails_clicked": 2, "forms": 0, "last_interaction": "2026-11-24", "last_type": "Email clicked"},
+      {"contact": "VP, Enterprise Architecture", "engagement_score": 18, "emails_opened": 5, "emails_clicked": 1, "forms": 0, "last_interaction": "2026-11-12", "last_type": "Email opened"},
+      {"contact": "Director, Digital Operations", "engagement_score": 12, "emails_opened": 4, "emails_clicked": 0, "forms": 0, "last_interaction": "2026-10-29", "last_type": "Email opened"}
+    ],
+    "forms": [
+      {"date": "2026-11-18", "form": "Agentic AI guide: asset download", "contact": "Head of AI Strategy and Partnerships"}
+    ]
+  }
+]
